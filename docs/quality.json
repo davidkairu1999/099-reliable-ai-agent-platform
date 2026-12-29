@@ -1,0 +1,187 @@
+{
+  "status": "PASS",
+  "project": "099-reliable-ai-agent-platform",
+  "checks": {
+    "lint": {
+      "started": true,
+      "timed_out": false,
+      "owned_process_group_stopped": true,
+      "exit_code": 0,
+      "process_exited": true,
+      "observed_seconds": 0.07184337498620152
+    },
+    "format": {
+      "started": true,
+      "timed_out": false,
+      "owned_process_group_stopped": true,
+      "exit_code": 0,
+      "process_exited": true,
+      "observed_seconds": 0.02033949992619455
+    },
+    "tests": {
+      "started": true,
+      "timed_out": false,
+      "owned_process_group_stopped": true,
+      "exit_code": 0,
+      "process_exited": true,
+      "observed_seconds": 15.786696374882013
+    },
+    "dependency-consistency": {
+      "started": true,
+      "timed_out": false,
+      "owned_process_group_stopped": true,
+      "exit_code": 0,
+      "process_exited": true,
+      "observed_seconds": 0.29161683400161564
+    },
+    "audit": {
+      "started": true,
+      "timed_out": false,
+      "owned_process_group_stopped": true,
+      "exit_code": 0,
+      "process_exited": true,
+      "observed_seconds": 0.5618446669541299
+    },
+    "build": {
+      "started": true,
+      "timed_out": false,
+      "owned_process_group_stopped": true,
+      "exit_code": 0,
+      "process_exited": true,
+      "observed_seconds": 0.8758237499278039
+    },
+    "installed-wheel": {
+      "started": true,
+      "timed_out": false,
+      "owned_process_group_stopped": true,
+      "exit_code": 0,
+      "process_exited": true,
+      "observed_seconds": 27.586119125131518
+    }
+  },
+  "source_sha256": {
+    ".github/workflows/ci.yml": "46303b6ac286a4dcaa680d003e0c42b671615caac7cd51b75a5abc9f9d4183ed",
+    ".gitignore": "031914d047f9db31009b9d492900530754199fc650bfb03579e9735ea6e4187f",
+    "MANIFEST.in": "9e713234befe015a55f27539404b62083901d4c51d39a6cbd674c450ecb042f8",
+    "agentdesk/__init__.py": "67157aaf8c1d9423d8e82629e5cb893144c70a3ce9a1ebdaef3414b3bded2916",
+    "agentdesk/__main__.py": "dd978bed7df584077a52d1c90aee6ccf668cd64cecfe26f2b6e9bc82d172246c",
+    "agentdesk/engine.py": "a5057bb144054d9e3fb18b440a85c690d7751d4804498d48e4a354cd8a75126a",
+    "agentdesk/evaluation.py": "637ae217d96b4a721d0e738b7eda3454637f62cb926fd2ece0ba8e7db574d5b9",
+    "agentdesk/llm-provenance.json": "627a3e7efe6624e4af10170c461af743186a1a83517adabac65459820974a979",
+    "agentdesk/llm.py": "de7ad3e976798e2a5932a80511505df0942fd50695c398fa87b95b01ed0e8287",
+    "agentdesk/planner.py": "ce394ecbbe31ca3dac9fb34d572b3e8e3b0c515543430e1117e7ea525fff5773",
+    "agentdesk/runtime.py": "d3ef15a3fd43ff534e469c1dd898fa4bbbaacba714a0872f3cde09dffd66db19",
+    "pyproject.toml": "0d0e012bf49d6b860da74fcc1ce367bbc40869d0768fe99181de5815fb50af30",
+    "requirements-dev.in": "69581b0d75faedd22b43bbf3518803087814978d94e39649116da045e0135872",
+    "requirements-dev.txt": "78a3e1cc3d910aa15a1a3cae2bec6ebc386b65b73b641150f195c40bb63049bf",
+    "requirements-runtime.in": "76337ad66551d16ed599628c27d28601c095800e249fed8c27afae83b7390d6d",
+    "requirements-runtime.txt": "e960d66994f5bb2cd5c2738a7e94bf73b044fa1aa091918c6045913abc264d63",
+    "scripts/demo.py": "e5256eb7834cb55647eeff915694944895b8e626043cd7d3bcba68d6b02af2e7",
+    "scripts/setup_runtime.py": "7981e47b292b1a4209c865011b06c11c1c1ad5db218cb4ca3be427ea756a7e0e",
+    "scripts/verify_wheel.py": "ef24610b812645c33a3089fec0e72cbeab8cc03169fe7a6cfbd785f44c20ad85",
+    "tests/test_engine.py": "8b5e3343307eccd611f75accd8a4e6712e7fb00340b4e70fe6e2eb46023961b3",
+    "tests/test_inference.py": "2b0cf66681ebceda4824d4bf90d297cf3f6fef3d08aef5d1a8a9f9a71e73503f",
+    "tests/test_ownership.py": "550519799cb6ec9a17571d230f58f9efcc13236883c854b11133be1f215eddc3",
+    "tests/test_runtime.py": "d520ffb65970a6bc80522c52fdcc22fceeea6e4de9adb0de93d9b923fee088c4"
+  },
+  "runner_sha256": {
+    "quality.py": "7eb79830273b7c5d8a1d6955edf31016c67802aa7bed4b5c082ce8dc75ee8f60",
+    "verify_wheel.py": "ef24610b812645c33a3089fec0e72cbeab8cc03169fe7a6cfbd785f44c20ad85"
+  },
+  "direct_runtime_sha256": "427c125956a51f29cf21c395686baca630d224501ddd767464dcfd4171ede156",
+  "tests": {
+    "tests": 54,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "covered_lines": 661,
+    "num_statements": 805,
+    "percent_covered": 79.17833800186742,
+    "percent_covered_display": "79",
+    "missing_lines": 144,
+    "excluded_lines": 0,
+    "percent_statements_covered": 82.11180124223603,
+    "percent_statements_covered_display": "82",
+    "num_branches": 266,
+    "num_partial_branches": 47,
+    "covered_branches": 187,
+    "missing_branches": 79,
+    "percent_branches_covered": 70.30075187969925,
+    "percent_branches_covered_display": "70"
+  },
+  "audit": {
+    "distributions": 49,
+    "findings": 0
+  },
+  "packaging": {
+    "status": "PASS",
+    "python": "3.12.2",
+    "platform": "macOS-26.7.4-arm64-arm-64bit",
+    "checks": {
+      "runtime-install": {
+        "started": true,
+        "timed_out": false,
+        "owned_process_group_stopped": true,
+        "exit_code": 0,
+        "process_exited": true,
+        "observed_seconds": 1.774327457882464
+      },
+      "wheel-install": {
+        "started": true,
+        "timed_out": false,
+        "owned_process_group_stopped": true,
+        "exit_code": 0,
+        "process_exited": true,
+        "observed_seconds": 0.5046502500772476
+      },
+      "dependency-consistency": {
+        "started": true,
+        "timed_out": false,
+        "owned_process_group_stopped": true,
+        "exit_code": 0,
+        "process_exited": true,
+        "observed_seconds": 0.2916454579681158
+      },
+      "import": {
+        "started": true,
+        "timed_out": false,
+        "owned_process_group_stopped": true,
+        "exit_code": 0,
+        "process_exited": true,
+        "observed_seconds": 0.07696787500753999
+      },
+      "cli-help": {
+        "started": true,
+        "timed_out": false,
+        "owned_process_group_stopped": true,
+        "exit_code": 0,
+        "process_exited": true,
+        "observed_seconds": 0.7765539169777185
+      },
+      "demo": {
+        "started": true,
+        "timed_out": false,
+        "owned_process_group_stopped": true,
+        "exit_code": 0,
+        "process_exited": true,
+        "observed_seconds": 24.029237875016406
+      }
+    },
+    "temporary_environment_removed": true,
+    "wheel_sha256": "dacc5e54dcee6b3a49dded26000bb03a3cdd65c3b1b915a1a207750e4d26f3ff",
+    "source_archive_sha256": "0e7dc1331c86e31a3e9a12575e0a275164ba6544c5e3b78940c9cfe38e70391e",
+    "source_archive_contents_verified": true,
+    "imported_from_installed_environment": true,
+    "demo_passed": true,
+    "runtime_receipt_matches_stdout": true,
+    "installed_runtime_sha256": "0927fb438fdef05cf9d8dfd40261cd3856eca56ccc1d3c17d9e89087fde3530e",
+    "direct_demo_evidence_preserved": true,
+    "all_started_process_groups_stopped": true
+  },
+  "observed_seconds": 45.22296416689642,
+  "source_unchanged": true,
+  "direct_runtime_preserved": true,
+  "all_started_process_groups_stopped": true
+}

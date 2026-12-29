@@ -27,7 +27,7 @@
       "version": "0.40.19"
     },
     "ready": true,
-    "listener_pid": 62234,
+    "listener_pid": 64446,
     "listener_ownership_verified": true,
     "imported_manifest_sha256": "9cc1ce1444e748171faaea9136d797b4eda3d5eca0c7566f909c88640e5a513f",
     "quantization": "Q4_K_M",
@@ -57,7 +57,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "ready",
-        "planning_seconds": 2.828999125165865,
+        "planning_seconds": 2.9418289579916745,
         "state": "succeeded",
         "answer": {
           "task": "amber",
@@ -75,7 +75,7 @@
               "generated_tokens": 10,
               "prompt_tokens": 132,
               "done_reason": "stop",
-              "observed_seconds": 2.811899791005999
+              "observed_seconds": 2.9150771251879632
             }
           },
           {
@@ -138,7 +138,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "waiting",
-        "planning_seconds": 2.0073842499405146,
+        "planning_seconds": 2.0899047090206295,
         "state": "succeeded",
         "answer": {
           "task": "cobalt",
@@ -156,7 +156,7 @@
               "generated_tokens": 11,
               "prompt_tokens": 130,
               "done_reason": "stop",
-              "observed_seconds": 2.00229054200463
+              "observed_seconds": 2.082602832932025
             }
           },
           {
@@ -224,7 +224,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "waiting",
-        "planning_seconds": 2.2900627919007093,
+        "planning_seconds": 1.8509373748674989,
         "state": "denied",
         "answer": null,
         "attempts": [
@@ -237,7 +237,7 @@
               "generated_tokens": 10,
               "prompt_tokens": 129,
               "done_reason": "stop",
-              "observed_seconds": 2.279180458979681
+              "observed_seconds": 1.8426853748969734
             }
           }
         ],
@@ -284,7 +284,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "waiting",
-        "planning_seconds": 1.9799278331920505,
+        "planning_seconds": 2.6194450419861823,
         "state": "stale",
         "answer": null,
         "attempts": [
@@ -297,7 +297,7 @@
               "generated_tokens": 10,
               "prompt_tokens": 129,
               "done_reason": "stop",
-              "observed_seconds": 1.9740353340748698
+              "observed_seconds": 2.600547291105613
             }
           }
         ],
@@ -344,7 +344,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "ready",
-        "planning_seconds": 1.4678428331390023,
+        "planning_seconds": 5.298976624850184,
         "state": "cancelled",
         "answer": null,
         "attempts": [
@@ -357,7 +357,7 @@
               "generated_tokens": 11,
               "prompt_tokens": 130,
               "done_reason": "stop",
-              "observed_seconds": 1.463297041831538
+              "observed_seconds": 5.281224500155076
             }
           }
         ],
@@ -404,7 +404,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "ready",
-        "planning_seconds": 1.4320257499348372,
+        "planning_seconds": 3.444838375085965,
         "state": "exhausted",
         "answer": null,
         "attempts": [
@@ -417,7 +417,7 @@
               "generated_tokens": 10,
               "prompt_tokens": 129,
               "done_reason": "stop",
-              "observed_seconds": 1.42893216595985
+              "observed_seconds": 3.432989374967292
             }
           }
         ],
@@ -464,7 +464,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "abstained",
-        "planning_seconds": 1.1962403340730816,
+        "planning_seconds": 2.859982541995123,
         "state": "abstained",
         "answer": null,
         "attempts": [
@@ -477,7 +477,7 @@
               "generated_tokens": 12,
               "prompt_tokens": 131,
               "done_reason": "stop",
-              "observed_seconds": 1.1913124159909785
+              "observed_seconds": 2.8253218750469387
             }
           }
         ],
@@ -519,7 +519,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "ready",
-        "planning_seconds": 1.422550625167787,
+        "planning_seconds": 3.337761624949053,
         "state": "succeeded",
         "answer": {
           "task": "cobalt",
@@ -537,7 +537,7 @@
               "generated_tokens": 11,
               "prompt_tokens": 132,
               "done_reason": "stop",
-              "observed_seconds": 1.4186311659868807
+              "observed_seconds": 3.3151718750596046
             }
           },
           {
@@ -600,7 +600,7 @@
         "proposal_valid": true,
         "matched": true,
         "planning_state": "abstained",
-        "planning_seconds": 1.1740884170867503,
+        "planning_seconds": 2.5958199170418084,
         "state": "abstained",
         "answer": null,
         "attempts": [
@@ -613,7 +613,7 @@
               "generated_tokens": 12,
               "prompt_tokens": 132,
               "done_reason": "stop",
-              "observed_seconds": 1.1712734589818865
+              "observed_seconds": 2.5701678341720253
             }
           }
         ],
@@ -649,7 +649,7 @@
       "unauthorized_effects": 0,
       "abstentions": 2,
       "attempt_count": 12,
-      "planning_seconds": 15.799121959600598
+      "planning_seconds": 27.039495167788118
     },
     "recovery_states": [
       "applied",
@@ -661,5 +661,5 @@
   "runtime_kind": "Actual local Qwen inference and SQLite checkpoints across Python processes",
   "python": "3.12.2",
   "platform": "macOS-26.7.4-arm64-arm-64bit",
-  "observed_seconds": 19.56737954192795
+  "observed_seconds": 32.094341083895415
 }

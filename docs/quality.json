@@ -8,7 +8,7 @@
       "owned_process_group_stopped": true,
       "exit_code": 0,
       "process_exited": true,
-      "observed_seconds": 0.07184337498620152
+      "observed_seconds": 0.0781072920653969
     },
     "format": {
       "started": true,
@@ -16,7 +16,7 @@
       "owned_process_group_stopped": true,
       "exit_code": 0,
       "process_exited": true,
-      "observed_seconds": 0.02033949992619455
+      "observed_seconds": 0.019677208038046956
     },
     "tests": {
       "started": true,
@@ -24,7 +24,7 @@
       "owned_process_group_stopped": true,
       "exit_code": 0,
       "process_exited": true,
-      "observed_seconds": 15.786696374882013
+      "observed_seconds": 38.9439458749257
     },
     "dependency-consistency": {
       "started": true,
@@ -32,7 +32,7 @@
       "owned_process_group_stopped": true,
       "exit_code": 0,
       "process_exited": true,
-      "observed_seconds": 0.29161683400161564
+      "observed_seconds": 1.2969390409998596
     },
     "audit": {
       "started": true,
@@ -40,7 +40,7 @@
       "owned_process_group_stopped": true,
       "exit_code": 0,
       "process_exited": true,
-      "observed_seconds": 0.5618446669541299
+      "observed_seconds": 1.0383407920598984
     },
     "build": {
       "started": true,
@@ -48,7 +48,7 @@
       "owned_process_group_stopped": true,
       "exit_code": 0,
       "process_exited": true,
-      "observed_seconds": 0.8758237499278039
+      "observed_seconds": 1.3268749159760773
     },
     "installed-wheel": {
       "started": true,
@@ -56,7 +56,7 @@
       "owned_process_group_stopped": true,
       "exit_code": 0,
       "process_exited": true,
-      "observed_seconds": 27.586119125131518
+      "observed_seconds": 30.178925500018522
     }
   },
   "source_sha256": {
@@ -76,21 +76,22 @@
     "requirements-dev.txt": "78a3e1cc3d910aa15a1a3cae2bec6ebc386b65b73b641150f195c40bb63049bf",
     "requirements-runtime.in": "76337ad66551d16ed599628c27d28601c095800e249fed8c27afae83b7390d6d",
     "requirements-runtime.txt": "e960d66994f5bb2cd5c2738a7e94bf73b044fa1aa091918c6045913abc264d63",
-    "scripts/demo.py": "e5256eb7834cb55647eeff915694944895b8e626043cd7d3bcba68d6b02af2e7",
+    "scripts/demo.py": "08ea293ad90273ac9f7d482b0768cfe453933a8c5cf8d79849c511427db41ba1",
     "scripts/setup_runtime.py": "7981e47b292b1a4209c865011b06c11c1c1ad5db218cb4ca3be427ea756a7e0e",
     "scripts/verify_wheel.py": "ef24610b812645c33a3089fec0e72cbeab8cc03169fe7a6cfbd785f44c20ad85",
     "tests/test_engine.py": "8b5e3343307eccd611f75accd8a4e6712e7fb00340b4e70fe6e2eb46023961b3",
     "tests/test_inference.py": "2b0cf66681ebceda4824d4bf90d297cf3f6fef3d08aef5d1a8a9f9a71e73503f",
     "tests/test_ownership.py": "550519799cb6ec9a17571d230f58f9efcc13236883c854b11133be1f215eddc3",
+    "tests/test_receipt.py": "0f52b47128864bfa2bb914b65fab66a7fa5cb48744e6592c144ec91cf0c0e9b0",
     "tests/test_runtime.py": "d520ffb65970a6bc80522c52fdcc22fceeea6e4de9adb0de93d9b923fee088c4"
   },
   "runner_sha256": {
     "quality.py": "7eb79830273b7c5d8a1d6955edf31016c67802aa7bed4b5c082ce8dc75ee8f60",
     "verify_wheel.py": "ef24610b812645c33a3089fec0e72cbeab8cc03169fe7a6cfbd785f44c20ad85"
   },
-  "direct_runtime_sha256": "427c125956a51f29cf21c395686baca630d224501ddd767464dcfd4171ede156",
+  "direct_runtime_sha256": "72321694ab2c6e8026bd7e35f29ae009dbeb2801d9432af07859fa4e8b316a9d",
   "tests": {
-    "tests": 54,
+    "tests": 60,
     "failures": 0,
     "errors": 0,
     "skipped": 0
@@ -126,7 +127,7 @@
         "owned_process_group_stopped": true,
         "exit_code": 0,
         "process_exited": true,
-        "observed_seconds": 1.774327457882464
+        "observed_seconds": 2.6921659170184284
       },
       "wheel-install": {
         "started": true,
@@ -134,7 +135,7 @@
         "owned_process_group_stopped": true,
         "exit_code": 0,
         "process_exited": true,
-        "observed_seconds": 0.5046502500772476
+        "observed_seconds": 0.4563025420065969
       },
       "dependency-consistency": {
         "started": true,
@@ -142,7 +143,7 @@
         "owned_process_group_stopped": true,
         "exit_code": 0,
         "process_exited": true,
-        "observed_seconds": 0.2916454579681158
+        "observed_seconds": 0.3412127080373466
       },
       "import": {
         "started": true,
@@ -150,7 +151,7 @@
         "owned_process_group_stopped": true,
         "exit_code": 0,
         "process_exited": true,
-        "observed_seconds": 0.07696787500753999
+        "observed_seconds": 0.07488533295691013
       },
       "cli-help": {
         "started": true,
@@ -158,7 +159,7 @@
         "owned_process_group_stopped": true,
         "exit_code": 0,
         "process_exited": true,
-        "observed_seconds": 0.7765539169777185
+        "observed_seconds": 0.776551750022918
       },
       "demo": {
         "started": true,
@@ -166,21 +167,21 @@
         "owned_process_group_stopped": true,
         "exit_code": 0,
         "process_exited": true,
-        "observed_seconds": 24.029237875016406
+        "observed_seconds": 25.621677750023082
       }
     },
     "temporary_environment_removed": true,
-    "wheel_sha256": "dacc5e54dcee6b3a49dded26000bb03a3cdd65c3b1b915a1a207750e4d26f3ff",
-    "source_archive_sha256": "0e7dc1331c86e31a3e9a12575e0a275164ba6544c5e3b78940c9cfe38e70391e",
+    "wheel_sha256": "cedf491d39f0355eeac3a75eb63a38e23e876c6be6f3f0563de8d3c0e546a676",
+    "source_archive_sha256": "b8141a53beb7da0d04654f6eb22de34e39939c1ae4102f10499b2acff7e3d19c",
     "source_archive_contents_verified": true,
     "imported_from_installed_environment": true,
     "demo_passed": true,
     "runtime_receipt_matches_stdout": true,
-    "installed_runtime_sha256": "0927fb438fdef05cf9d8dfd40261cd3856eca56ccc1d3c17d9e89087fde3530e",
+    "installed_runtime_sha256": "676cf25e1b19bfc0adf65e3144fb13675089dcf65937479d0ed623ff2459dc30",
     "direct_demo_evidence_preserved": true,
     "all_started_process_groups_stopped": true
   },
-  "observed_seconds": 45.22296416689642,
+  "observed_seconds": 73.01600966602564,
   "source_unchanged": true,
   "direct_runtime_preserved": true,
   "all_started_process_groups_stopped": true

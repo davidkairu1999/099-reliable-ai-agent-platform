@@ -28,7 +28,7 @@ The first direct evaluation met eight of nine expectations. Denial followed anot
 
 The full quality runner passed Ruff lint and format, pytest, dependency consistency, hash-locked dependency audit, source/wheel builds, and a clean installed-wheel real runtime demonstration.
 
-- Tests: 54 collected, 0 failures, 0 errors, 0 skipped.
+- Tests: 60 collected, 0 failures, 0 errors, 0 skipped.
 - Statements: 661/805 (82.11%).
 - Branches: 187/266 (70.30%).
 - Combined coverage: 79.18%.
